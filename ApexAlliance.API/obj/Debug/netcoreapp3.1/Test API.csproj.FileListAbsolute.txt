@@ -1,0 +1,42 @@
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\bin\Debug\netcoreapp3.1\appsettings.Development.json
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\bin\Debug\netcoreapp3.1\appsettings.json
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\bin\Debug\netcoreapp3.1\Test API.exe
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\bin\Debug\netcoreapp3.1\Test API.deps.json
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\bin\Debug\netcoreapp3.1\Test API.runtimeconfig.json
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\bin\Debug\netcoreapp3.1\Test API.runtimeconfig.dev.json
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\bin\Debug\netcoreapp3.1\Test API.dll
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\bin\Debug\netcoreapp3.1\Test API.pdb
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.csprojAssemblyReference.cache
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.AssemblyInfoInputs.cache
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.AssemblyInfo.cs
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.csproj.CoreCompileInputs.cache
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\obj\Debug\netcoreapp3.1\staticwebassets\Test API.StaticWebAssets.Manifest.cache
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\obj\Debug\netcoreapp3.1\staticwebassets\Test API.StaticWebAssets.xml
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\obj\Debug\netcoreapp3.1\scopedcss\bundle\Test API.styles.css
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.RazorTargetAssemblyInfo.cache
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.dll
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.pdb
+C:\Users\Blagojcho.Zhelezarsk\source\repos\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.genruntimeconfig.cache
+C:\Users\Baze\Desktop\Test API\Test API\bin\Debug\netcoreapp3.1\appsettings.Development.json
+C:\Users\Baze\Desktop\Test API\Test API\bin\Debug\netcoreapp3.1\appsettings.json
+C:\Users\Baze\Desktop\Test API\Test API\bin\Debug\netcoreapp3.1\Properties\launchSettings.json
+C:\Users\Baze\Desktop\Test API\Test API\bin\Debug\netcoreapp3.1\Test API.exe
+C:\Users\Baze\Desktop\Test API\Test API\bin\Debug\netcoreapp3.1\Test API.deps.json
+C:\Users\Baze\Desktop\Test API\Test API\bin\Debug\netcoreapp3.1\Test API.runtimeconfig.json
+C:\Users\Baze\Desktop\Test API\Test API\bin\Debug\netcoreapp3.1\Test API.runtimeconfig.dev.json
+C:\Users\Baze\Desktop\Test API\Test API\bin\Debug\netcoreapp3.1\Test API.dll
+C:\Users\Baze\Desktop\Test API\Test API\bin\Debug\netcoreapp3.1\Test API.pdb
+C:\Users\Baze\Desktop\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.csprojAssemblyReference.cache
+C:\Users\Baze\Desktop\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.AssemblyInfoInputs.cache
+C:\Users\Baze\Desktop\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.AssemblyInfo.cs
+C:\Users\Baze\Desktop\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.RazorTargetAssemblyInfo.cache
+C:\Users\Baze\Desktop\Test API\Test API\obj\Debug\netcoreapp3.1\staticwebassets\Test API.StaticWebAssets.Manifest.cache
+C:\Users\Baze\Desktop\Test API\Test API\obj\Debug\netcoreapp3.1\staticwebassets\Test API.StaticWebAssets.xml
+C:\Users\Baze\Desktop\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.dll
+C:\Users\Baze\Desktop\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.pdb
+C:\Users\Baze\Desktop\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.genruntimeconfig.cache
+C:\Users\Baze\Desktop\Test API\Test API\bin\Debug\netcoreapp3.1\MySqlConnector.dll
+C:\Users\Baze\Desktop\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.csproj.CoreCompileInputs.cache
+C:\Users\Baze\Desktop\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Baze\Desktop\Test API\Test API\obj\Debug\netcoreapp3.1\Test API.csproj.CopyComplete

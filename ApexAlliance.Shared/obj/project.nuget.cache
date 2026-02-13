@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "TheZhALA4H0rwYjt+EqFIRuhhv59H2m4ew91Ja3qRby16VVWcM6BJToYOy7S4zzVGw888VAQfkLkk4OWeEqtbQ==",
+  "success": true,
+  "projectFilePath": "E:\\Projects\\ApexAllianceAPI\\apexallianceapi\\ApexAlliance\\ApexAlliance.Shared\\ApexAlliance.Shared.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\3.1.0\\microsoft.windowsdesktop.app.ref.3.1.0.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.netcore.app.ref\\3.1.0\\microsoft.netcore.app.ref.3.1.0.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\3.1.10\\microsoft.aspnetcore.app.ref.3.1.10.nupkg.sha512"
+  ],
+  "logs": []
+}

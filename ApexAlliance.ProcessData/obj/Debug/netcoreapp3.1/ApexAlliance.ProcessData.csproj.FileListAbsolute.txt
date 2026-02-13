@@ -1,0 +1,13 @@
+C:\Users\Bazhe\source\github\repos\apexallianceapi\ApexAlliance\ApexAlliance.ProcessData\bin\Debug\netcoreapp3.1\ApexAlliance.ProcessData.deps.json
+C:\Users\Bazhe\source\github\repos\apexallianceapi\ApexAlliance\ApexAlliance.ProcessData\bin\Debug\netcoreapp3.1\ApexAlliance.ProcessData.dll
+C:\Users\Bazhe\source\github\repos\apexallianceapi\ApexAlliance\ApexAlliance.ProcessData\bin\Debug\netcoreapp3.1\ApexAlliance.ProcessData.pdb
+C:\Users\Bazhe\source\github\repos\apexallianceapi\ApexAlliance\ApexAlliance.ProcessData\bin\Debug\netcoreapp3.1\ApexAlliance.DBs.dll
+C:\Users\Bazhe\source\github\repos\apexallianceapi\ApexAlliance\ApexAlliance.ProcessData\bin\Debug\netcoreapp3.1\ApexAlliance.DBs.pdb
+C:\Users\Bazhe\source\github\repos\apexallianceapi\ApexAlliance\ApexAlliance.ProcessData\obj\Debug\netcoreapp3.1\ApexAlliance.ProcessData.csproj.AssemblyReference.cache
+C:\Users\Bazhe\source\github\repos\apexallianceapi\ApexAlliance\ApexAlliance.ProcessData\obj\Debug\netcoreapp3.1\ApexAlliance.ProcessData.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bazhe\source\github\repos\apexallianceapi\ApexAlliance\ApexAlliance.ProcessData\obj\Debug\netcoreapp3.1\ApexAlliance.ProcessData.AssemblyInfoInputs.cache
+C:\Users\Bazhe\source\github\repos\apexallianceapi\ApexAlliance\ApexAlliance.ProcessData\obj\Debug\netcoreapp3.1\ApexAlliance.ProcessData.AssemblyInfo.cs
+C:\Users\Bazhe\source\github\repos\apexallianceapi\ApexAlliance\ApexAlliance.ProcessData\obj\Debug\netcoreapp3.1\ApexAlliance.ProcessData.csproj.CoreCompileInputs.cache
+C:\Users\Bazhe\source\github\repos\apexallianceapi\ApexAlliance\ApexAlliance.ProcessData\obj\Debug\netcoreapp3.1\ApexAlliance.ProcessData.csproj.CopyComplete
+C:\Users\Bazhe\source\github\repos\apexallianceapi\ApexAlliance\ApexAlliance.ProcessData\obj\Debug\netcoreapp3.1\ApexAlliance.ProcessData.dll
+C:\Users\Bazhe\source\github\repos\apexallianceapi\ApexAlliance\ApexAlliance.ProcessData\obj\Debug\netcoreapp3.1\ApexAlliance.ProcessData.pdb

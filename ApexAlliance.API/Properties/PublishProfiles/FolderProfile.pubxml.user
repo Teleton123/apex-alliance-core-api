@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <_PublishTargetUrl>ftp://win5078.site4now.net/site1</_PublishTargetUrl>
+    <EncryptedPassword>
+    </EncryptedPassword>
+    <History>True|2022-12-05T08:50:56.6497737Z;True|2022-11-30T10:19:43.7032756+01:00;False|2022-11-30T10:15:17.4008160+01:00;True|2022-11-30T10:08:26.3590994+01:00;False|2022-11-30T10:07:32.9912952+01:00;False|2022-11-30T10:05:57.4195890+01:00;False|2022-11-30T10:00:03.6829404+01:00;True|2022-11-29T18:46:39.1579434+01:00;True|2022-11-24T12:00:00.3557227+01:00;False|2022-11-24T11:59:10.3177200+01:00;False|2022-11-24T11:58:16.2566901+01:00;True|2022-11-24T09:48:04.1097101+01:00;False|2022-11-24T09:46:21.6379786+01:00;True|2022-11-23T09:49:34.5817248+01:00;False|2022-11-23T09:48:44.0279159+01:00;True|2022-11-23T08:49:56.6662398+01:00;False|2022-11-23T08:49:08.3437028+01:00;True|2022-11-22T16:05:34.9528454+01:00;False|2022-11-22T16:04:37.4525834+01:00;True|2022-11-21T15:53:24.8168807+01:00;False|2022-11-21T15:47:43.2981797+01:00;True|2022-11-14T13:08:45.4977270+01:00;False|2022-11-14T13:07:57.5055209+01:00;True|2022-11-14T12:49:24.4624237+01:00;False|2022-11-14T12:48:20.3696571+01:00;True|2022-11-14T12:16:33.3515053+01:00;False|2022-11-14T12:10:35.5633474+01:00;True|2022-11-09T15:08:18.5051081+01:00;True|2022-11-08T14:36:27.8155352+01:00;True|2022-11-08T09:32:50.4368341+01:00;True|2022-11-08T08:43:53.8909410+01:00;True|2022-11-04T23:03:12.1007004+01:00;True|2022-11-03T11:11:32.8213715+01:00;True|2022-10-28T14:47:31.5663083+02:00;False|2022-10-28T14:45:56.2404245+02:00;True|2022-10-25T16:25:05.1552847+02:00;False|2022-10-25T16:23:59.1069890+02:00;True|2022-10-25T16:11:19.0573599+02:00;True|2022-10-25T14:18:25.3343220+02:00;False|2022-10-25T14:17:29.9034485+02:00;True|2022-10-25T14:06:03.8003748+02:00;True|2022-10-19T12:59:33.5812438+02:00;False|2022-10-19T12:55:45.1256183+02:00;True|2022-10-19T10:51:50.5598827+02:00;False|2022-10-19T10:49:32.0586038+02:00;False|2022-10-19T10:48:40.9763076+02:00;True|2022-10-18T16:00:37.9050202+02:00;False|2022-10-18T15:58:05.1211047+02:00;False|2022-10-18T15:56:58.6147420+02:00;True|2022-10-13T12:56:08.4569929+02:00;True|2022-10-12T12:57:07.7079560+02:00;True|2022-10-10T14:15:19.3218529+02:00;False|2022-10-10T14:14:00.6226269+02:00;True|2022-10-03T12:30:13.7628469+02:00;True|2022-09-30T12:19:22.2758924+02:00;False|2022-09-30T12:18:12.7717608+02:00;False|2022-09-30T12:12:55.1902692+02:00;True|2022-09-30T08:59:28.2905091+02:00;True|2022-09-29T15:38:33.5451509+02:00;True|2022-09-23T09:23:52.4853534+02:00;True|2022-06-07T09:48:22.8715842+02:00;True|2022-04-21T10:27:57.9489128+02:00;True|2022-04-14T09:31:31.7358105+02:00;True|2022-01-17T18:26:08.6638109+01:00;False|2022-01-17T18:23:58.6306933+01:00;True|2022-01-12T18:26:27.8713324+01:00;</History>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="AmazonReviewsAPI.deps.json">
+      <publishTime>11/30/2022 10:19:10</publishTime>
+    </File>
+    <File Include="AmazonReviewsAPI.dll">
+      <publishTime>11/30/2022 10:19:10</publishTime>
+    </File>
+    <File Include="AmazonReviewsAPI.exe">
+      <publishTime>11/30/2022 10:19:10</publishTime>
+    </File>
+    <File Include="AmazonReviewsAPI.pdb">
+      <publishTime>11/30/2022 10:19:10</publishTime>
+    </File>
+    <File Include="AmazonReviewsAPI.runtimeconfig.json">
+      <publishTime>04/14/2022 09:30:44</publishTime>
+    </File>
+    <File Include="ApexAlliance.Amazon.dll">
+      <publishTime>12/05/2022 09:49:00</publishTime>
+    </File>
+    <File Include="ApexAlliance.Amazon.pdb">
+      <publishTime>12/05/2022 09:49:00</publishTime>
+    </File>
+    <File Include="ApexAlliance.API.deps.json">
+      <publishTime>12/05/2022 09:49:05</publishTime>
+    </File>
+    <File Include="ApexAlliance.API.dll">
+      <publishTime>12/05/2022 09:49:05</publishTime>
+    </File>
+    <File Include="ApexAlliance.API.exe">
+      <publishTime>12/05/2022 09:49:05</publishTime>
+    </File>
+    <File Include="ApexAlliance.API.pdb">
+      <publishTime>12/05/2022 09:49:05</publishTime>
+    </File>
+    <File Include="ApexAlliance.API.runtimeconfig.json">
+      <publishTime>12/05/2022 09:49:05</publishTime>
+    </File>
+    <File Include="ApexAlliance.BrandAnalytics.dll">
+      <publishTime>12/05/2022 09:48:59</publishTime>
+    </File>
+    <File Include="ApexAlliance.BrandAnalytics.pdb">
+      <publishTime>12/05/2022 09:48:59</publishTime>
+    </File>
+    <File Include="ApexAlliance.BusinessReport.dll">
+      <publishTime>12/05/2022 09:49:02</publishTime>
+    </File>
+    <File Include="ApexAlliance.BusinessReport.pdb">
+      <publishTime>12/05/2022 09:49:02</publishTime>
+    </File>
+    <File Include="ApexAlliance.DBs.dll">
+      <publishTime>12/05/2022 09:48:54</publishTime>
+    </File>
+    <File Include="ApexAlliance.DBs.pdb">
+      <publishTime>12/05/2022 09:48:54</publishTime>
+    </File>
+    <File Include="ApexAlliance.EcomAnalytics.dll">
+      <publishTime>12/05/2022 09:48:58</publishTime>
+    </File>
+    <File Include="ApexAlliance.EcomAnalytics.pdb">
+      <publishTime>12/05/2022 09:48:58</publishTime>
+    </File>
+    <File Include="ApexAlliance.Errors.dll">
+      <publishTime>12/05/2022 09:49:02</publishTime>
+    </File>
+    <File Include="ApexAlliance.Errors.pdb">
+      <publishTime>12/05/2022 09:49:02</publishTime>
+    </File>
+    <File Include="ApexAlliance.HeliumTen.dll">
+      <publishTime>12/05/2022 09:49:01</publishTime>
+    </File>
+    <File Include="ApexAlliance.HeliumTen.pdb">
+      <publishTime>12/05/2022 09:49:01</publishTime>
+    </File>
+    <File Include="ApexAlliance.PPC.dll">
+      <publishTime>12/05/2022 09:49:01</publishTime>
+    </File>
+    <File Include="ApexAlliance.PPC.pdb">
+      <publishTime>12/05/2022 09:49:01</publishTime>
+    </File>
+    <File Include="ApexAlliance.ScaleInsights.dll">
+      <publishTime>12/05/2022 09:48:59</publishTime>
+    </File>
+    <File Include="ApexAlliance.ScaleInsights.pdb">
+      <publishTime>12/05/2022 09:48:59</publishTime>
+    </File>
+    <File Include="ApexAlliance.Sellerboard.dll">
+      <publishTime>12/05/2022 09:49:00</publishTime>
+    </File>
+    <File Include="ApexAlliance.Sellerboard.pdb">
+      <publishTime>12/05/2022 09:49:00</publishTime>
+    </File>
+    <File Include="appsettings.Development.json">
+      <publishTime>06/13/2021 03:09:30</publishTime>
+    </File>
+    <File Include="appsettings.json">
+      <publishTime>12/01/2022 11:55:59</publishTime>
+    </File>
+    <File Include="cs/Microsoft.CodeAnalysis.CSharp.resources.dll">
+      <publishTime>12/09/2019 17:08:58</publishTime>
+    </File>
+    <File Include="cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:09:12</publishTime>
+    </File>
+    <File Include="cs/Microsoft.CodeAnalysis.resources.dll">
+      <publishTime>12/09/2019 17:07:46</publishTime>
+    </File>
+    <File Include="cs/Microsoft.CodeAnalysis.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:08:36</publishTime>
+    </File>
+    <File Include="de/Microsoft.CodeAnalysis.CSharp.resources.dll">
+      <publishTime>12/09/2019 17:08:58</publishTime>
+    </File>
+    <File Include="de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:09:12</publishTime>
+    </File>
+    <File Include="de/Microsoft.CodeAnalysis.resources.dll">
+      <publishTime>12/09/2019 17:07:46</publishTime>
+    </File>
+    <File Include="de/Microsoft.CodeAnalysis.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:08:36</publishTime>
+    </File>
+    <File Include="dotnet-aspnet-codegenerator-design.dll">
+      <publishTime>09/02/2021 21:12:02</publishTime>
+    </File>
+    <File Include="es/Microsoft.CodeAnalysis.CSharp.resources.dll">
+      <publishTime>12/09/2019 17:09:00</publishTime>
+    </File>
+    <File Include="es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:09:12</publishTime>
+    </File>
+    <File Include="es/Microsoft.CodeAnalysis.resources.dll">
+      <publishTime>12/09/2019 17:07:46</publishTime>
+    </File>
+    <File Include="es/Microsoft.CodeAnalysis.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:08:36</publishTime>
+    </File>
+    <File Include="ExcelDataReader.dll">
+      <publishTime>02/05/2019 04:39:54</publishTime>
+    </File>
+    <File Include="fr/Microsoft.CodeAnalysis.CSharp.resources.dll">
+      <publishTime>12/09/2019 17:09:00</publishTime>
+    </File>
+    <File Include="fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:09:12</publishTime>
+    </File>
+    <File Include="fr/Microsoft.CodeAnalysis.resources.dll">
+      <publishTime>12/09/2019 17:07:46</publishTime>
+    </File>
+    <File Include="fr/Microsoft.CodeAnalysis.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:08:36</publishTime>
+    </File>
+    <File Include="HtmlAgilityPack.dll">
+      <publishTime>02/12/2021 17:52:34</publishTime>
+    </File>
+    <File Include="it/Microsoft.CodeAnalysis.CSharp.resources.dll">
+      <publishTime>12/09/2019 17:09:00</publishTime>
+    </File>
+    <File Include="it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:09:12</publishTime>
+    </File>
+    <File Include="it/Microsoft.CodeAnalysis.resources.dll">
+      <publishTime>12/09/2019 17:07:46</publishTime>
+    </File>
+    <File Include="it/Microsoft.CodeAnalysis.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:08:36</publishTime>
+    </File>
+    <File Include="ja/Microsoft.CodeAnalysis.CSharp.resources.dll">
+      <publishTime>12/09/2019 17:09:00</publishTime>
+    </File>
+    <File Include="ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:09:12</publishTime>
+    </File>
+    <File Include="ja/Microsoft.CodeAnalysis.resources.dll">
+      <publishTime>12/09/2019 17:07:46</publishTime>
+    </File>
+    <File Include="ja/Microsoft.CodeAnalysis.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:08:36</publishTime>
+    </File>
+    <File Include="ko/Microsoft.CodeAnalysis.CSharp.resources.dll">
+      <publishTime>12/09/2019 17:09:00</publishTime>
+    </File>
+    <File Include="ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:09:12</publishTime>
+    </File>
+    <File Include="ko/Microsoft.CodeAnalysis.resources.dll">
+      <publishTime>12/09/2019 17:07:46</publishTime>
+    </File>
+    <File Include="ko/Microsoft.CodeAnalysis.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:08:36</publishTime>
+    </File>
+    <File Include="Microsoft.AspNetCore.Razor.Language.dll">
+      <publishTime>11/16/2019 07:08:46</publishTime>
+    </File>
+    <File Include="Microsoft.CodeAnalysis.CSharp.dll">
+      <publishTime>12/09/2019 17:08:58</publishTime>
+    </File>
+    <File Include="Microsoft.CodeAnalysis.CSharp.Workspaces.dll">
+      <publishTime>12/09/2019 17:09:12</publishTime>
+    </File>
+    <File Include="Microsoft.CodeAnalysis.dll">
+      <publishTime>12/09/2019 17:07:46</publishTime>
+    </File>
+    <File Include="Microsoft.CodeAnalysis.Razor.dll">
+      <publishTime>11/16/2019 07:08:52</publishTime>
+    </File>
+    <File Include="Microsoft.CodeAnalysis.Workspaces.dll">
+      <publishTime>12/09/2019 17:08:34</publishTime>
+    </File>
+    <File Include="Microsoft.DotNet.PlatformAbstractions.dll">
+      <publishTime>11/22/2017 11:48:10</publishTime>
+    </File>
+    <File Include="Microsoft.Extensions.DependencyModel.dll">
+      <publishTime>11/22/2017 11:48:14</publishTime>
+    </File>
+    <File Include="Microsoft.Extensions.PlatformAbstractions.dll">
+      <publishTime>11/14/2016 21:41:30</publishTime>
+    </File>
+    <File Include="Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll">
+      <publishTime>09/02/2021 21:11:34</publishTime>
+    </File>
+    <File Include="Microsoft.VisualStudio.Web.CodeGeneration.Core.dll">
+      <publishTime>09/02/2021 21:11:44</publishTime>
+    </File>
+    <File Include="Microsoft.VisualStudio.Web.CodeGeneration.dll">
+      <publishTime>09/02/2021 21:11:52</publishTime>
+    </File>
+    <File Include="Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll">
+      <publishTime>09/02/2021 21:11:50</publishTime>
+    </File>
+    <File Include="Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll">
+      <publishTime>09/02/2021 21:11:42</publishTime>
+    </File>
+    <File Include="Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll">
+      <publishTime>09/02/2021 21:11:40</publishTime>
+    </File>
+    <File Include="Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll">
+      <publishTime>09/02/2021 21:11:52</publishTime>
+    </File>
+    <File Include="MySqlConnector.dll">
+      <publishTime>11/21/2022 01:35:28</publishTime>
+    </File>
+    <File Include="Nancy.dll">
+      <publishTime>04/27/2019 12:54:46</publishTime>
+    </File>
+    <File Include="Newtonsoft.Json.dll">
+      <publishTime>03/17/2021 21:03:36</publishTime>
+    </File>
+    <File Include="NuGet.Frameworks.dll">
+      <publishTime>04/24/2018 23:27:10</publishTime>
+    </File>
+    <File Include="pl/Microsoft.CodeAnalysis.CSharp.resources.dll">
+      <publishTime>12/09/2019 17:09:00</publishTime>
+    </File>
+    <File Include="pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:09:12</publishTime>
+    </File>
+    <File Include="pl/Microsoft.CodeAnalysis.resources.dll">
+      <publishTime>12/09/2019 17:07:48</publishTime>
+    </File>
+    <File Include="pl/Microsoft.CodeAnalysis.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:08:36</publishTime>
+    </File>
+    <File Include="pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll">
+      <publishTime>12/09/2019 17:09:00</publishTime>
+    </File>
+    <File Include="pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:09:14</publishTime>
+    </File>
+    <File Include="pt-BR/Microsoft.CodeAnalysis.resources.dll">
+      <publishTime>12/09/2019 17:07:48</publishTime>
+    </File>
+    <File Include="pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:08:36</publishTime>
+    </File>
+    <File Include="RestSharp.dll">
+      <publishTime>07/15/2021 16:51:10</publishTime>
+    </File>
+    <File Include="ru/Microsoft.CodeAnalysis.CSharp.resources.dll">
+      <publishTime>12/09/2019 17:09:00</publishTime>
+    </File>
+    <File Include="ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:09:14</publishTime>
+    </File>
+    <File Include="ru/Microsoft.CodeAnalysis.resources.dll">
+      <publishTime>12/09/2019 17:07:48</publishTime>
+    </File>
+    <File Include="ru/Microsoft.CodeAnalysis.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:08:36</publishTime>
+    </File>
+    <File Include="runtimes/win/lib/netcoreapp2.0/System.Text.Encoding.CodePages.dll">
+      <publishTime>10/19/2020 20:47:54</publishTime>
+    </File>
+    <File Include="System.Composition.AttributedModel.dll">
+      <publishTime>05/11/2016 04:55:42</publishTime>
+    </File>
+    <File Include="System.Composition.Convention.dll">
+      <publishTime>05/11/2016 04:55:42</publishTime>
+    </File>
+    <File Include="System.Composition.Hosting.dll">
+      <publishTime>05/11/2016 04:55:42</publishTime>
+    </File>
+    <File Include="System.Composition.Runtime.dll">
+      <publishTime>05/11/2016 04:55:44</publishTime>
+    </File>
+    <File Include="System.Composition.TypedParts.dll">
+      <publishTime>05/11/2016 04:55:46</publishTime>
+    </File>
+    <File Include="System.Diagnostics.DiagnosticSource.dll">
+      <publishTime>10/23/2021 01:45:02</publishTime>
+    </File>
+    <File Include="System.Runtime.CompilerServices.Unsafe.dll">
+      <publishTime>10/23/2021 01:40:56</publishTime>
+    </File>
+    <File Include="System.Text.Encoding.CodePages.dll">
+      <publishTime>10/19/2020 20:47:18</publishTime>
+    </File>
+    <File Include="tr/Microsoft.CodeAnalysis.CSharp.resources.dll">
+      <publishTime>12/09/2019 17:09:00</publishTime>
+    </File>
+    <File Include="tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:09:14</publishTime>
+    </File>
+    <File Include="tr/Microsoft.CodeAnalysis.resources.dll">
+      <publishTime>12/09/2019 17:07:48</publishTime>
+    </File>
+    <File Include="tr/Microsoft.CodeAnalysis.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:08:36</publishTime>
+    </File>
+    <File Include="web.config">
+      <publishTime>12/05/2022 09:49:15</publishTime>
+    </File>
+    <File Include="zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll">
+      <publishTime>12/09/2019 17:09:00</publishTime>
+    </File>
+    <File Include="zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:09:14</publishTime>
+    </File>
+    <File Include="zh-Hans/Microsoft.CodeAnalysis.resources.dll">
+      <publishTime>12/09/2019 17:07:48</publishTime>
+    </File>
+    <File Include="zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:08:36</publishTime>
+    </File>
+    <File Include="zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll">
+      <publishTime>12/09/2019 17:09:00</publishTime>
+    </File>
+    <File Include="zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:09:14</publishTime>
+    </File>
+    <File Include="zh-Hant/Microsoft.CodeAnalysis.resources.dll">
+      <publishTime>12/09/2019 17:07:48</publishTime>
+    </File>
+    <File Include="zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll">
+      <publishTime>12/09/2019 17:08:36</publishTime>
+    </File>
+  </ItemGroup>
+</Project>
